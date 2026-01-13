@@ -10,7 +10,8 @@ export const CLINICS: Clinic[] = [
     phone: '+91 22 5550 0199',
     hours: 'Mon-Sat: 9am - 8pm',
     image: 'https://images.unsplash.com/photo-1629909615184-74f495363b67?auto=format&fit=crop&w=600&q=80',
-    coordinates: { lat: 18.9256, lng: 72.8242 }
+    coordinates: { lat: 18.9256, lng: 72.8242 },
+    tags: ['Open Now', 'Implants', 'Emergency']
   },
   {
     id: 'c2',
@@ -20,7 +21,8 @@ export const CLINICS: Clinic[] = [
     phone: '+91 11 4440 0144',
     hours: 'Mon-Sun: 10am - 8pm',
     image: 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=600&q=80',
-    coordinates: { lat: 28.5272, lng: 77.2389 }
+    coordinates: { lat: 28.5272, lng: 77.2389 },
+    tags: ['Braces', 'Open Now']
   },
   {
     id: 'c3',
@@ -30,7 +32,8 @@ export const CLINICS: Clinic[] = [
     phone: '+91 80 2220 0123',
     hours: 'Mon-Sat: 8am - 9pm',
     image: 'https://images.unsplash.com/photo-1516549655169-df83a0833860?auto=format&fit=crop&w=600&q=80',
-    coordinates: { lat: 12.9378, lng: 77.6934 }
+    coordinates: { lat: 12.9378, lng: 77.6934 },
+    tags: ['Emergency', 'Implants']
   },
   {
     id: 'c4',
@@ -40,7 +43,8 @@ export const CLINICS: Clinic[] = [
     phone: '+91 40 6660 0198',
     hours: 'Mon-Sat: 9am - 7pm',
     image: 'https://images.unsplash.com/photo-1504813184591-01572f98c85f?auto=format&fit=crop&w=600&q=80',
-    coordinates: { lat: 17.4313, lng: 78.4069 }
+    coordinates: { lat: 17.4313, lng: 78.4069 },
+    tags: ['Braces', 'Implants']
   }
 ];
 
@@ -90,7 +94,8 @@ export const DOCTORS: Doctor[] = [
     specialty: 'Orthodontist',
     locationId: 'c1',
     image: 'https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=300&q=80',
-    credentials: ['MDS (Ortho), AIIMS Delhi', 'Invisalign Certified']
+    credentials: ['MDS (Ortho), AIIMS Delhi', 'Invisalign Certified'],
+    experience: '12+ yrs'
   },
   {
     id: 'd2',
@@ -98,7 +103,8 @@ export const DOCTORS: Doctor[] = [
     specialty: 'Oral Surgeon',
     locationId: 'c2',
     image: 'https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=300&q=80',
-    credentials: ['MDS (Maxillofacial), Manipal', 'Fellow, IBOMS']
+    credentials: ['MDS (Maxillofacial), Manipal', 'Fellow, IBOMS'],
+    experience: '15+ yrs'
   },
   {
     id: 'd3',
@@ -106,15 +112,17 @@ export const DOCTORS: Doctor[] = [
     specialty: 'General Dentist',
     locationId: 'c3',
     image: 'https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=300&q=80',
-    credentials: ['BDS, Nair Hospital Mumbai', 'Member, IDA']
+    credentials: ['BDS, Nair Hospital Mumbai', 'Member, IDA'],
+    experience: '8+ yrs'
   },
-   {
+  {
     id: 'd4',
     name: 'Dr. Vikram Singh',
     specialty: 'Cosmetic Dentist',
     locationId: 'c1',
     image: 'https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&w=300&q=80',
-    credentials: ['MDS, King George Lucknow', 'AACD Member']
+    credentials: ['MDS, King George Lucknow', 'AACD Member'],
+    experience: '10+ yrs'
   }
 ];
 

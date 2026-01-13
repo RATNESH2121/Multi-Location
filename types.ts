@@ -7,6 +7,7 @@ export interface Clinic {
   hours: string;
   image: string;
   coordinates: { lat: number; lng: number };
+  tags?: string[];
 }
 
 export interface Doctor {
@@ -16,6 +17,7 @@ export interface Doctor {
   locationId: string; // Links to Clinic
   image: string;
   credentials: string[];
+  experience: string;
 }
 
 export interface Service {
